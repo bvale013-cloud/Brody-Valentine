@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+    font-family: "Limelight", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* centers inline-block items */
+.navbar {
+      background-color: red;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+  display: inline-block;
+  color: rgb(209, 15, 15);
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 0 5px;
+}
+
+.navbar a:hover {
+  background-color: rgb(10, 10, 10);
+  border-radius: 4px;
+  color:rgb(79, 129, 130)
+}
+  
